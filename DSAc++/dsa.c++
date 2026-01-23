@@ -114,29 +114,55 @@
 
 
 // CHECK IF NO. IS PRIME OR NOT :
+// #include <iostream>
+// using namespace std;
+
+// int main(){
+//     int n;
+//     int count = 0;
+//     cout<<"Enter Your No. = ";
+//     cin>>n;
+
+//     for(int i=2; i<n; i++){
+//         if(n%i==0){
+//             count++;
+//         }
+//     }
+
+//     if(count >=1){
+//         cout<<"Not a Prime No. ="<< n << endl;
+//     } else{
+//         cout<<"Prime No. ="<< n << endl;
+//     }
+//     return 0;
+// }
+
+
+
+// PATTERNS 
+
+// #include <iostream> // MAKING N NO. OF SQUARE PATTERN
+// using namespace std;
+
+// int main(){
+//     int n;
+//     cout<<"Enter Your No. =";
+//     cin>>n;
+
+//     for(int i=1; i<=n; i++){ //OUTER LOOP
+//         for(int j=1; j<=n; j++){ //INNER LOOP
+//             cout<<j;
+//         }
+//         cout<<endl;
+//     }
+//     return 0;
+// }
+
+
 #include <iostream>
 using namespace std;
 
 int main(){
-    int n;
-    int count = 0;
-    cout<<"Enter Your No. = ";
-    cin>>n;
 
-    for(int i=2; i<n; i++){
-        if(n%i==0){
-            count++;
-        }
-    }
-
-    if(count >=1){
-        cout<<"Not a Prime No. ="<< n << endl;
-    } else{
-        cout<<"Prime No. ="<< n << endl;
-    }
-    return 0;
+    
 }
-
-
-// LEC-04 
-
